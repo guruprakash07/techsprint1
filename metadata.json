@@ -1,0 +1,7 @@
+{
+  "name": "Smart FIR & Case Tracking System",
+  "description": "A modern digital policing platform for secure FIR registration by officials and transparent tracking for victims using unique Tracking IDs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
